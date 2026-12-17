@@ -1,16 +1,20 @@
-## Hi there 👋
+ # Hi, I'm Divya! 👋
 
-<!--
-**divyabudugula2006-sys/divyabudugula2006-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE – Data Science Student
+📊 Aspiring Data Analyst
+🐍 Learning Python and SQL
 
-Here are some ideas to get you started:
+## Currently Learning
+- Python
+- SQL
+- Excel
+- Data Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Goals
+- Build practical projects
+- Improve my technical skills
+- Gain internship experience
+- Grow as a Data Analyst
+
+## My GitHub
+[Visit My GitHub](https://github.com/divyabudugula2006-sys)
